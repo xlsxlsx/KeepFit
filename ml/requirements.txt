@@ -1,0 +1,5 @@
+# Install a CUDA-compatible PyTorch + torchvision pair from https://pytorch.org/get-started/locally/ first.
+Pillow>=11
+numpy>=2
+onnx>=1.17
+onnxruntime>=1.20

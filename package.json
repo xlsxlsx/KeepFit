@@ -1,0 +1,65 @@
+{
+  "name": "keepfit-desktop",
+  "productName": "KeepFit",
+  "version": "0.3.0",
+  "private": true,
+  "description": "本地优先的健康饮食记录应用",
+  "author": "KeepFit",
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "start": "npm run build && node desktop/launch.cjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "package:win": "npm run build && node scripts/package_desktop.cjs",
+    "check:python": "python -m py_compile ml/train.py ml/infer.py ml/prepare_coco.py ml/prepare_cafsd.py ml/extract_dataset.py ml/install_model.py ml/training_data.py",
+    "test:desktop": "node tests/desktop-flow.cjs",
+    "test:package": "node tests/package-smoke.cjs",
+    "test:model": "node tests/model-flow.cjs",
+    "package:model": "npm run package:win",
+    "test:catalog": "node tests/catalog-flow.cjs",
+    "build:catalog": "python scripts/build_food_catalog.py"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "typescript": "^5.9.0",
+    "vite": "8.3.5",
+    "vitest": "5.1.0",
+    "electron": "45.2.2",
+    "electron-builder": "26.18.0",
+    "@playwright/test": "^1.56.0"
+  },
+  "build": {
+    "appId": "local.keepfit.desktop",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "desktop/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "ml",
+        "to": "ml",
+        "filter": [
+          "infer.py"
+        ]
+      }
+    ],
+    "win": {
+      "target": "portable",
+      "artifactName": "KeepFit-${version}-Windows.${ext}"
+    }
+  }
+}

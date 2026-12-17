@@ -1,0 +1,109 @@
+dataset	fdcId	name	state	category	aliases	allergens	note
+legacy	169712	白米饭（中餐蒸米饭参考）	熟重	主食薯类	米饭;白米饭;蒸米饭;rice		中餐馆蒸米饭参考条目，实际配方可能不同。
+legacy	168930	白米饭（中粒米，无强化）	熟重	主食薯类	米饭;白米饭;中粒米饭		
+legacy	168932	白米饭（短粒米，无强化）	熟重	主食薯类	米饭;白米饭;短粒米饭		
+legacy	169704	糙米饭（长粒米）	熟重	主食薯类	糙米饭;糙米;米饭		
+foundation	2512381	大米（长粒白米，生）	生重	主食薯类	大米;生米;白米;长粒米		干重，不能用于熟米饭克重。
+foundation	2512380	糙米（长粒，生）	生重	主食薯类	糙米;生糙米		干重，不能用于糙米饭克重。
+foundation	2512379	小米（全谷，生）	生重	主食薯类	小米;生小米;millet		
+legacy	168871	熟小米	熟重	主食薯类	熟小米;小米饭		不是任意稀释比例的小米粥。
+foundation	2346396	燕麦片（原味，全谷压片）	生重	主食薯类	燕麦;燕麦片;oats;rolled oats	燕麦	干重，不是加水后的燕麦粥。
+legacy	173905	燕麦粥（清水煮，无盐）	熟重	主食薯类	燕麦粥;燕麦;porridge	燕麦	配比以参考条目为准。
+survey	2708418	米粥（USDA参考配方）	熟重	主食薯类	白粥;米粥;稀饭;congee;porridge		米水比例不同会改变每百克营养含量。
+survey	2708352	熟面条（USDA参考配方）	熟重	主食薯类	面条;熟面条;水煮面;noodles	小麦	不包含用户额外添加的浇头和汤汁。
+survey	2708356	熟米粉（USDA参考配方）	熟重	主食薯类	米粉;熟米粉;米线;rice noodles		
+survey	2708355	绿豆粉丝（熟）	熟重	主食薯类	粉丝;绿豆粉丝;熟粉丝		
+legacy	168928	意大利面（熟，无盐无强化）	熟重	主食薯类	意面;意大利面;通心粉;pasta	小麦	不含酱汁。
+foundation	2758998	意大利面（干，强化）	生重	主食薯类	干意面;干意大利面;pasta dry	小麦	干重，不能用于熟面重量。
+foundation	2758993	白面包（市售参考）	即食	主食薯类	面包;白面包;吐司;bread	小麦	品牌和配方不同，包装食品优先使用实物标签。
+legacy	172688	全麦面包（市售参考）	即食	主食薯类	全麦面包;全麦吐司;面包;whole wheat bread	小麦	
+legacy	169761	小麦面粉（通用，无强化）	生重	主食薯类	面粉;小麦粉;小麦面粉;flour	小麦	
+legacy	170686	熟荞麦粒	熟重	主食薯类	荞麦;荞麦饭;buckwheat		
+legacy	170026	土豆（生，带皮）	生重	主食薯类	土豆;马铃薯;洋芋;potatoes;potato		
+legacy	170440	土豆（水煮去皮，无盐）	熟重	主食薯类	土豆;马铃薯;水煮土豆;potatoes		不含额外油脂。
+legacy	168482	红薯（生）	生重	主食薯类	红薯;番薯;地瓜;甘薯;sweet potato		
+legacy	168484	红薯（水煮去皮）	熟重	主食薯类	红薯;番薯;地瓜;水煮红薯		
+foundation	2710826	甜玉米粒（鲜，生）	生重	主食薯类	玉米;甜玉米;玉米粒;corn		可食玉米粒重量，不含玉米芯。
+legacy	168539	甜玉米（白玉米，水煮无盐）	熟重	主食薯类	玉米;煮玉米;甜玉米;corn		仅可食部分，不含玉米芯。
+foundation	2346406	黄瓜（生，带皮）	生重	蔬菜菌类	黄瓜;青瓜;cucumber		
+legacy	169225	黄瓜（生，去皮）	生重	蔬菜菌类	黄瓜;青瓜;去皮黄瓜;cucumber		
+legacy	170457	番茄（红番茄，生）	生重	蔬菜菌类	番茄;西红柿;tomato;tomatoes		
+legacy	170050	番茄（熟）	熟重	蔬菜菌类	番茄;西红柿;熟番茄		不代表加油炒番茄的配方。
+foundation	747447	西兰花（生）	生重	蔬菜菌类	西兰花;绿花菜;青花菜;broccoli		
+legacy	169967	西兰花（水煮无盐）	熟重	蔬菜菌类	西兰花;水煮西兰花;broccoli		
+foundation	2258586	胡萝卜（生）	生重	蔬菜菌类	胡萝卜;红萝卜;carrot;carrots		
+legacy	170394	胡萝卜（水煮无盐）	熟重	蔬菜菌类	胡萝卜;水煮胡萝卜;carrot		
+foundation	1999633	菠菜（成熟叶）	生重	蔬菜菌类	菠菜;spinach		
+legacy	168463	菠菜（水煮无盐）	熟重	蔬菜菌类	菠菜;水煮菠菜;spinach		
+legacy	169975	卷心菜（生）	生重	蔬菜菌类	卷心菜;包菜;圆白菜;甘蓝;cabbage		
+legacy	169976	卷心菜（水煮无盐）	熟重	蔬菜菌类	卷心菜;包菜;圆白菜;cabbage		
+legacy	169979	大白菜（生）	生重	蔬菜菌类	大白菜;白菜;napa cabbage		
+legacy	169980	大白菜（水煮无盐）	熟重	蔬菜菌类	大白菜;白菜;煮白菜		
+legacy	170390	小白菜（生）	生重	蔬菜菌类	小白菜;青菜;油菜;pak choi		仅小白菜参考，青菜需核对具体品种。
+foundation	2346388	结球生菜（生）	生重	蔬菜菌类	生菜;球生菜;lettuce		
+foundation	2346391	绿叶生菜（生）	生重	蔬菜菌类	生菜;绿叶生菜;lettuce		
+foundation	1999629	白蘑菇	生重	蔬菜菌类	蘑菇;白蘑菇;口蘑;mushrooms;mushroom		不是所有菌菇的通用营养值。
+legacy	169252	白蘑菇（水煮无盐）	熟重	蔬菜菌类	蘑菇;白蘑菇;口蘑;煮蘑菇		
+legacy	169242	香菇（鲜，生）	生重	蔬菜菌类	香菇;鲜香菇;shiitake		
+legacy	169382	金针菇（生）	生重	蔬菜菌类	金针菇;enoki		
+legacy	168580	平菇（生）	生重	蔬菜菌类	平菇;蚝菇;oyster mushroom		
+legacy	170000	洋葱（生）	生重	蔬菜菌类	洋葱;onion		
+legacy	170001	洋葱（水煮无盐）	熟重	蔬菜菌类	洋葱;煮洋葱		
+foundation	2685577	茄子（生）	生重	蔬菜菌类	茄子;eggplant		
+legacy	169229	茄子（水煮无盐）	熟重	蔬菜菌类	茄子;煮茄子		不能代替吸油炒茄子的营养值。
+legacy	170427	青甜椒（生）	生重	蔬菜菌类	青椒;甜椒;青甜椒;bell pepper		
+legacy	169383	黄甜椒（生）	生重	蔬菜菌类	黄椒;黄甜椒;彩椒		
+legacy	168448	南瓜（生）	生重	蔬菜菌类	南瓜;pumpkin		
+legacy	168449	南瓜（水煮无盐）	熟重	蔬菜菌类	南瓜;水煮南瓜		
+legacy	169291	西葫芦（生，带皮）	生重	蔬菜菌类	西葫芦;角瓜;zucchini		
+legacy	169292	西葫芦（水煮无盐）	熟重	蔬菜菌类	西葫芦;煮西葫芦		
+legacy	169988	芹菜（生）	生重	蔬菜菌类	芹菜;celery		
+legacy	169986	菜花（生）	生重	蔬菜菌类	菜花;花菜;花椰菜;cauliflower		
+legacy	168389	芦笋（生）	生重	蔬菜菌类	芦笋;asparagus		
+legacy	169210	竹笋（生）	生重	蔬菜菌类	竹笋;笋;bamboo shoots		
+legacy	169961	四季豆（生）	生重	蔬菜菌类	四季豆;菜豆;芸豆;green beans		
+legacy	169141	四季豆（水煮无盐）	熟重	蔬菜菌类	四季豆;煮四季豆;green beans		
+legacy	170419	青豌豆（生）	生重	蔬菜菌类	豌豆;青豌豆;peas		
+legacy	170420	青豌豆（水煮无盐）	熟重	蔬菜菌类	豌豆;青豌豆;peas		
+legacy	169230	大蒜（生）	生重	蔬菜菌类	大蒜;蒜;garlic		
+foundation	1750340	苹果（富士，带皮）	生重	水果	苹果;富士苹果;apple;apples		可食部分，核对是否带皮。
+foundation	1750341	苹果（嘎啦，带皮）	生重	水果	苹果;嘎啦苹果;apple		
+foundation	1105314	香蕉（成熟或略成熟）	生重	水果	香蕉;banana;bananas		果肉重量，不含香蕉皮。
+foundation	746771	橙子（脐橙）	生重	水果	橙子;脐橙;橙;orange;oranges		果肉重量，不含果皮。
+legacy	169118	梨（生）	生重	水果	梨;梨子;pear		
+foundation	325430	黄桃（生）	生重	水果	桃;桃子;黄桃;peach		不包含果核。
+foundation	2346412	红葡萄（无籽）	生重	水果	葡萄;红葡萄;grapes		
+foundation	2346413	绿葡萄（无籽）	生重	水果	葡萄;绿葡萄;青葡萄;grapes		
+legacy	167765	西瓜（生）	生重	水果	西瓜;watermelon		仅果肉，不含瓜皮。
+foundation	2346409	草莓（生）	生重	水果	草莓;strawberry;strawberries		
+foundation	327046	猕猴桃（绿心，生）	生重	水果	猕猴桃;奇异果;kiwi;kiwifruit		
+legacy	169910	芒果（生）	生重	水果	芒果;mango		不包含果皮与果核。
+foundation	2346398	菠萝（生）	生重	水果	菠萝;凤梨;pineapple		
+foundation	2346411	蓝莓（生）	生重	水果	蓝莓;blueberry;blueberries		
+legacy	171719	甜樱桃（生）	生重	水果	樱桃;车厘子;cherry		不包含果核。
+legacy	169949	李子（生）	生重	水果	李子;plum		
+legacy	171705	牛油果（生）	生重	水果	牛油果;鳄梨;avocado		
+legacy	169926	木瓜（生）	生重	水果	木瓜;papaya		
+legacy	167746	柠檬（生，去皮）	生重	水果	柠檬;lemon		
+legacy	173424	水煮鸡蛋（全蛋）	熟重	蛋奶豆类	水煮蛋;煮鸡蛋;鸡蛋;boiled eggs	鸡蛋	不含蛋壳。
+legacy	173423	煎鸡蛋（USDA参考做法）	熟重	蛋奶豆类	煎蛋;荷包蛋;鸡蛋;fried eggs	鸡蛋	参考做法的油量不等于实际用油量。
+legacy	171287	鸡蛋（生，全蛋）	生重	蛋奶豆类	生鸡蛋;鸡蛋;egg	鸡蛋	不含蛋壳。
+foundation	746782	全脂牛奶（3.25%乳脂，强化维生素D）	即食	蛋奶豆类	牛奶;全脂牛奶;milk	牛奶	按克重计量；不默认毫升等于克。
+legacy	171284	原味全脂酸奶（参考）	即食	蛋奶豆类	酸奶;原味酸奶;yogurt	牛奶	品牌食品优先使用包装标签。
+foundation	328637	切达奶酪	即食	蛋奶豆类	奶酪;芝士;切达奶酪;cheese	牛奶	不是全部奶酪品种的通用值。
+legacy	172475	硬豆腐（硫酸钙凝固）	即食	蛋奶豆类	豆腐;老豆腐;硬豆腐;tofu	大豆	不同凝固剂和含水量会改变成分。
+legacy	172476	普通豆腐（硫酸钙凝固）	即食	蛋奶豆类	豆腐;普通豆腐;tofu	大豆	
+legacy	169283	毛豆（水煮无盐）	熟重	蛋奶豆类	毛豆;青大豆;edamame	大豆	豆粒重量，不含豆荚。
+legacy	173740	干芸豆（水煮无盐）	熟重	蛋奶豆类	芸豆;红腰豆;kidney beans		
+legacy	172421	小扁豆（水煮无盐）	熟重	蛋奶豆类	小扁豆;兵豆;lentils		
+foundation	2684441	三文鱼（养殖大西洋鲑，生）	生重	肉鱼坚果	鱼;鱼类;三文鱼;鲑鱼;fish;salmon	鱼	鱼的品种不能仅凭通用类别确定。
+legacy	175168	三文鱼（养殖大西洋鲑，干热烹调）	熟重	肉鱼坚果	鱼;鱼类;三文鱼;烤三文鱼;fish	鱼	
+foundation	2684442	罗非鱼（养殖，生）	生重	肉鱼坚果	鱼;鱼类;罗非鱼;tilapia;fish	鱼	
+legacy	175177	罗非鱼（干热烹调）	熟重	肉鱼坚果	鱼;鱼类;罗非鱼;fish	鱼	
+legacy	171477	鸡胸肉（去皮，烤制）	熟重	肉鱼坚果	鸡胸肉;烤鸡胸;鸡肉;chicken breast		
+legacy	171476	炸鸡胸肉（带皮裹面粉参考）	熟重	肉鱼坚果	炸鸡;炸鸡胸;fried chicken	小麦	裹粉和油量为参考配方，不代表所有炸鸡。
+legacy	170567	巴旦木（扁桃仁）	即食	肉鱼坚果	巴旦木;扁桃仁;almond	扁桃仁	
+legacy	170187	核桃仁	即食	肉鱼坚果	核桃;核桃仁;walnut	核桃	
+legacy	171413	橄榄油	即食	油脂	橄榄油;olive oil		按实际食用克数单独记录。
+
+
